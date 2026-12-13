@@ -5,11 +5,12 @@
  * Prompt: "Write a car controller for an endless driving game where the car stays at the origin and
  *          steers sideways, with WASD controls that switch to the arrow keys while a typing prompt
  *          is active, a speed multiplier for accelerating and braking, and a tilt on the car model."
+ * Revision (December 13, 2026): Keys are now read through the Key list instead of KeyControl,
+ *          which removes the need for the UnityEngine.InputSystem.Controls namespace.
  */
 
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Controls;
 
 [RequireComponent(typeof(Rigidbody))]
 public class CarController : MonoBehaviour
@@ -80,19 +81,19 @@ public class CarController : MonoBehaviour
         if (TypingState.IsTyping)
         {
             // During a typing prompt only the arrow keys drive, so typed letters never steer
-            steer = Axis(keyboard.leftArrowKey, keyboard.rightArrowKey);
-            throttle = Axis(keyboard.downArrowKey, keyboard.upArrowKey);
+            steer = Axis(keyboard, Key.LeftArrow, Key.RightArrow);
+            throttle = Axis(keyboard, Key.DownArrow, Key.UpArrow);
         }
         else
         {
-            steer = Axis(keyboard.aKey, keyboard.dKey);
-            throttle = Axis(keyboard.sKey, keyboard.wKey);
+            steer = Axis(keyboard, Key.A, Key.D);
+            throttle = Axis(keyboard, Key.S, Key.W);
         }
     }
 
     // Combines two keys into one axis: positive key = +1, negative key = -1
-    float Axis(KeyControl negative, KeyControl positive)
+    float Axis(Keyboard keyboard, Key negative, Key positive)
     {
-        return (positive.isPressed ? 1f : 0f) - (negative.isPressed ? 1f : 0f);
+        return (keyboard[positive].isPressed ? 1f : 0f) - (keyboard[negative].isPressed ? 1f : 0f);
     }
 }
