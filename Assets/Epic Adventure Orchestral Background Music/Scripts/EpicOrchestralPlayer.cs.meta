@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a101e4c0b7a14f019001000000000001
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 23837
+  packageName: Epic Adventure Orchestral Background Music (Free Sample)
+  packageVersion: 1.7
+  assetPath: Assets/Epic Adventure Orchestral Background Music/Scripts/EpicOrchestralPlayer.cs
+  uploadId: 1076398

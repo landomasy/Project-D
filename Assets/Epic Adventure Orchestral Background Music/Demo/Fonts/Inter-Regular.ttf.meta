@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: a101e4c0b7a14f019001000000000004
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Inter
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 23837
+  packageName: Epic Adventure Orchestral Background Music (Free Sample)
+  packageVersion: 1.7
+  assetPath: Assets/Epic Adventure Orchestral Background Music/Demo/Fonts/Inter-Regular.ttf
+  uploadId: 1076398

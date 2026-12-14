@@ -1,0 +1,16 @@
+Third-Party Notices — Epic Adventure Orchestral Background Music
+================================================================
+
+All music compositions, orchestral loops, transition clips, endings, artwork,
+and C# scripts in Epic Adventure Orchestral Background Music are original works
+created by Marma.
+
+The Adaptive Audio Studio demo scene bundles the following open-source font
+under a permissive commercial-redistribution license:
+
+--------------------------------------------------------------------------------
+1. Inter (Inter-Regular.ttf)
+   Copyright (c) 2016–2024 The Inter Project Authors (https://rsms.me/inter/)
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   https://scripts.sil.org/OFL
+--------------------------------------------------------------------------------
